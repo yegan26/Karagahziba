@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارآگاه دانا | پرونده راز آب شور</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--navy:#172554;--blue:#3156a6;--sky:#dff4ff;--cream:#fffaf0;--pink:#ff8eae;--yellow:#ffd66b;--green:#57c7a2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--navy);background:radial-gradient(circle at 12% 18%,#fff0c8 0 7%,transparent 7.5%),radial-gradient(circle at 88% 30%,#d7f4ff 0 9%,transparent 9.5%),linear-gradient(145deg,#e7f5ff,#f7edff 55%,#fff4e6);overflow-x:hidden}
+body:before,body:after{content:"✦  ·  ✧     ✦      ·  ✧";position:fixed;color:#8da9df;opacity:.38;font-size:26px;letter-spacing:18px;pointer-events:none;z-index:-1}
+body:before{top:12%;left:2%;transform:rotate(-18deg)}body:after{bottom:12%;right:1%;transform:rotate(12deg)}
+header{padding:18px 14px 28px;text-align:center;color:white;background:linear-gradient(120deg,#172554,#3156a6 58%,#647ee0);border-radius:0 0 34px 34px;box-shadow:0 10px 28px #243d7c30;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;width:220px;height:220px;border:2px solid #ffffff20;border-radius:50%;top:-145px;right:-50px}
+header:after{content:"";position:absolute;width:160px;height:160px;border:2px solid #ffffff20;border-radius:50%;bottom:-120px;left:8%}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px}
+.logo{width:62px;height:62px;border-radius:22px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-size:36px;box-shadow:inset 0 0 18px #ffffff20}
+header h1{font-size:clamp(23px,5vw,32px);margin:0;font-weight:900}
+header p{margin:6px 0 0;color:#e5edff;font-size:13px}
+main{width:min(760px,100%);margin:18px auto;padding:0 13px 15px}
+.topline{display:flex;align-items:center;justify-content:space-between;color:#50618d;font-size:12px;font-weight:700;margin:0 4px 8px}
+.progress{height:12px;background:#ffffffb8;border:1px solid #dce5fa;border-radius:30px;overflow:hidden;margin-bottom:16px;box-shadow:inset 0 2px 4px #20345b10}
+.progress div{height:100%;width:0;background:linear-gradient(90deg,#61d7b1,#ffcf62,#ff91b3);border-radius:30px;transition:width .5s}
+.panel{background:#ffffffed;border:2px solid white;border-radius:28px;padding:clamp(18px,4vw,30px);box-shadow:0 12px 35px #334a7c17;min-height:350px;position:relative;overflow:hidden;animation:pop .35s ease}
+.panel:before{content:"";position:absolute;width:125px;height:125px;border-radius:50%;background:#edf5ff;top:-78px;left:-42px;z-index:0}
+.panel>*{position:relative}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.hidden{display:none!important}.center{text-align:center}
+.hero-art{width:145px;height:145px;margin:2px auto 14px;border-radius:42px;background:linear-gradient(145deg,#fff1c8,#ffe0eb);display:grid;place-items:center;font-size:78px;box-shadow:0 10px 0 #f4d8c8,0 16px 25px #344b7718;transform:rotate(-3deg)}
+h2{font-size:clamp(21px,4vw,27px);color:#28478e;margin:12px 0}
+.lead{line-height:2;color:#596789;margin:8px auto 16px;max-width:560px}
+.tag{display:inline-block;background:#fff2c9;color:#8a5a08;border-radius:30px;padding:6px 13px;font-size:12px;font-weight:800}
+input{width:100%;max-width:390px;padding:14px 16px;border:2px solid #dbe5fa;border-radius:16px;font:inherit;background:#f8fbff;outline:none;text-align:center}
+input:focus{border-color:#6484d7;box-shadow:0 0 0 4px #6484d722}
+button{font-family:inherit;border:0;border-radius:16px;padding:13px 20px;font-size:15px;font-weight:800;cursor:pointer;transition:.18s;box-shadow:0 4px 0 #00000012}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #00000012}
+.primary{background:linear-gradient(120deg,#3156a6,#587cda);color:white}
+.secondary{background:#eaf0ff;color:#3156a6}
+button:disabled{opacity:.45;cursor:not-allowed}
+.options{display:grid;gap:10px;margin:18px 0}
+.option{width:100%;text-align:right;background:#f4f7ff;color:#2c3f6b;border:2px solid #e3eafa;box-shadow:none;padding:14px 16px;display:flex;align-items:center;gap:10px}
+.option:before{content:"";width:13px;height:13px;border:2px solid #9aadd9;border-radius:50%;flex:none}
+.option.selected{background:#e8efff;border-color:#587bd0;color:#233f86}
+.option.selected:before{background:#426bc0;border:4px solid #dce7ff}
+.feedback{background:#fff7df;border:1px solid #ffe6a3;padding:13px 15px;border-radius:16px;margin:14px 0;line-height:2;color:#70501c}
+.hint{font-size:13px;color:#8290ad;text-align:center}
+.step-card{background:linear-gradient(145deg,#f3f8ff,#fff6f1);border:1px solid #e4eafa;border-radius:24px;padding:20px;text-align:center;margin:15px 0}
+.scene{height:155px;border-radius:20px;background:linear-gradient(140deg,#dff4ff,#fff0d6);display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;position:relative;overflow:hidden}
+.scene .big{font-size:76px;filter:drop-shadow(0 5px 3px #25375b18)}
+.scene .spark{position:absolute;font-size:20px;color:#e4a83c}.scene .s1{top:15px;right:20%}.scene .s2{bottom:15px;left:18%}
+.step-card h3{color:#3156a6;font-size:20px;margin:8px 0}
+.step-card p{line-height:2;color:#536383;margin:8px auto;max-width:550px}
+.step-count{display:inline-block;background:#e6edff;color:#3156a6;padding:5px 13px;border-radius:30px;font-size:12px;font-weight:800}
+.actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.warning{font-size:12px;color:#9a6a25;background:#fff8e9;border-radius:12px;padding:10px;line-height:1.9;margin-top:16px}
+.medal{font-size:85px;animation:bob 1.8s infinite ease-in-out}@keyframes bob{50%{transform:translateY(-8px) rotate(5deg)}}
+.stars{font-size:25px;letter-spacing:7px;color:#f2bd43;margin:8px}
+footer{text-align:center;padding:18px 12px 30px;color:#637397;font-size:12px;line-height:2}
+.credit{display:inline-block;background:#ffffffb8;border:1px solid #e2e9f7;border-radius:16px;padding:10px 20px}
+.credit strong{color:#3156a6}
+@media(max-width:480px){.panel{padding:19px 16px;min-height:330px}.hero-art{width:125px;height:125px;font-size:68px}.scene{height:135px}.scene .big{font-size:65px}button{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">🕵️</div><div><h1>کارآگاه دانا</h1><p>پرونده محرمانه شماره ۰۰۷ | راز آب شور</p></div></div>
+</header>
+<main>
+ <div class="topline"><span id="phase">آماده‌سازی مأموریت</span><span id="pct">۰٪</span></div>
+ <div class="progress"><div id="bar"></div></div>
+ <section class="panel center" id="start">
+  <span class="tag">🔐 پرونده ویژه علوم</span>
+  <div class="hero-art">🕵️‍♀️</div>
+  <h2>سلام کارآگاه کوچولو!</h2>
+  <p class="lead">یک معمای علمی به دفتر کارآگاهی ما رسیده! آیا می‌توانیم از آب شور، آب بدون نمک به دست بیاوریم؟ برای کشف حقیقت باید سرنخ‌ها را پیدا کنی، آزمایش را ببینی و پرونده را حل کنی.</p>
+  <input id="student" placeholder="اسم کارآگاه را اینجا بنویس...">
+  <p><button class="primary" onclick="begin()">ورود به پرونده <span>🚀</span></button></p>
+  <p class="hint">برای شروع، نام خودت را وارد کن.</p>
+ </section>
+ <section class="panel hidden" id="guide">
+  <div class="center"><span class="tag">مرحله ۱ از ۳ | جمع‌آوری سرنخ</span><div class="hero-art">💡</div><h2>قدرت پیش‌بینی تو!</h2><p class="lead">قبل از اینکه آزمایش را ببینی، مثل یک دانشمند فکر کن. پاسخ درست را حدس بزن!</p></div>
+  <div id="guideContent"></div><div class="center"><button class="primary" id="guideNext" onclick="nextGuide()">سرنخ بعدی ←</button></div>
+ </section>
+ <section class="panel hidden" id="experiment">
+  <div class="center"><span class="tag">مرحله ۲ از ۳ | بررسی شواهد</span><h2>آزمایشگاه کارآگاه دانا 🧪</h2><p class="lead">هر مرحله را با دقت بخوان و تصویرش را بررسی کن.</p></div>
+  <div class="step-card"><div class="scene"><span class="spark s1">✦</span><span class="big" id="expEmoji">💧</span><span class="spark s2">✧</span></div><span class="step-count" id="expNumber"></span><h3 id="expTitle"></h3><p id="expText"></p></div>
+  <div class="actions"><button class="secondary" onclick="previousStep()">→ مرحله قبل</button><button class="primary" id="expNext" onclick="nextStep()">مرحله بعد ←</button></div>
+  <div class="warning">⚠️ نکته ایمنی: گرم‌کردن آب و کار با اجاق گاز فقط با نظارت مستقیم بزرگسال انجام شود. دانش‌آموزان این بخش را به‌تنهایی اجرا نکنند.</div>
+ </section>
+ <section class="panel hidden" id="quiz">
+  <div class="center"><span class="tag">مرحله ۳ از ۳ | حل پرونده</span><div class="hero-art">🔎</div><h2>آزمون نهایی کارآگاه!</h2><p class="lead">حالا که شواهد را دیدی، به پرسش‌های پرونده پاسخ بده.</p></div>
+  <div id="quizContent"></div><div class="center"><button class="primary" id="quizNext" onclick="nextQuiz()">ثبت پاسخ</button></div>
+ </section>
+ <section class="panel center hidden" id="finish">
+  <div class="medal">🏆</div><div class="stars">★ ★ ★</div><span class="tag">پرونده با موفقیت بررسی شد</span><h2>آفرین کارآگاه دانا!</h2><p class="lead" id="resultText"></p><h2 id="score"></h2><div id="award" class="feedback"></div>
+  <button class="primary" onclick="location.reload()">🔄 شروع یک مأموریت تازه</button>
+ </section>
+</main>
+<footer><div class="credit"><strong>طراح:</strong> یگانه طالبی<br>اداره تکنولوژی گروه‌های آموزشی و بررسی محتوا</div><div>✨ یاد می‌گیریم، کشف می‌کنیم، می‌درخشیم ✨</div></footer>
+<script>
+const guides=[
+{q:"اگر نمک را داخل آب بریزیم، چه اتفاقی می‌افتد؟",a:["نمک در آب حل می‌شود.","نمک به بخار تبدیل می‌شود.","آب یخ می‌زند."],hint:"به یاد بیاور وقتی نمک را در آب هم می‌زنیم چه می‌شود!"},
+{q:"اگر آب نمک را گرم کنیم و بجوشانیم، چه چیزی از آن بلند می‌شود؟",a:["دانه‌های نمک","بخار آب","تکه‌های یخ"],hint:"به بخاری فکر کن که هنگام جوشیدن کتری می‌بینی!"},
+{q:"اگر بخار آب به یک سطح خیلی سرد برخورد کند، چه اتفاقی می‌افتد؟",a:["به قطره‌های آب تبدیل می‌شود.","به نمک تبدیل می‌شود.","ناپدید می‌شود."],hint:"به قطره‌هایی فکر کن که روی شیشه سرد تشکیل می‌شوند!"},
+{q:"آیا می‌توانیم از آب شور، آب بدون نمک به دست بیاوریم؟",a:["بله، با یک روش علمی","خیر، هرگز","فقط با یخ زدن آب"],hint:"حدس خودت را ثبت کن؛ در آزمایش پاسخ را پیدا می‌کنی!"}
+];
+const steps=[
+["💧","مرحله اول: آماده کردن آب","ابتدا مقداری آب درون یک ظرف می‌ریزیم."],
+["🧂","مرحله دوم: اضافه کردن نمک","مقداری نمک به آب اضافه می‌کنیم و آن را هم می‌زنیم تا حل شود."],
+["🧊","مرحله سوم: سرد کردن درِ قابلمه","درِ قابلمه را درون جایخی یخچال قرار می‌دهیم تا کاملاً سرد شود."],
+["🔥","مرحله چهارم: جوشاندن آب نمک","ظرف آب نمک را با کمک بزرگ‌تر روی اجاق گاز قرار می‌دهیم تا آب به جوش بیاید. در این مرحله آب مایع به بخار تبدیل می‌شود."],
+["🌫️","مرحله پنجم: تشکیل قطره‌های آب","درِ سرد قابلمه را با کمک بزرگ‌تر روی بخار آب نگه می‌داریم. بخار با برخورد به سطح سرد، سرد می‌شود و قطره‌های آب تشکیل می‌دهد."],
+["💧","مرحله ششم: جمع‌آوری آب","با کمک یکی از اعضای خانواده، قطره‌های آب جمع‌شده روی درِ قابلمه را در یک ظرف تمیز جمع‌آوری می‌کنیم."]
+];
+const quizzes=[
+{q:"۱. به نظر شما مزه آب جمع‌آوری‌شده شور است یا بدون نمک؟",a:["شور است.","شور نیست و نمک ندارد."],correct:1,explain:"آفرین! نمک در ظرف اولیه باقی می‌ماند و بخار آب، نمک را همراه خود نمی‌برد."},
+{q:"۲. در مرحله ششم چه تغییر حالتی رخ داده است؟",a:["مایع به گاز","گاز به مایع","جامد به مایع"],correct:1,explain:"در مرحله ششم بخار آب به قطره‌های مایع تبدیل شده است. به این تغییر، میعان یا چگالش می‌گوییم."},
+{q:"۳. در مرحله چهارم چه تغییر حالتی رخ داده است؟",a:["مایع به گاز","گاز به مایع","مایع به جامد"],correct:0,explain:"در مرحله چهارم آب با جوشیدن به بخار تبدیل می‌شود؛ یعنی از مایع به گاز."}
+];
+let g=0,e=0,q=0,score=0,answered=false,guideAnswers=[];
+const phaseNames=['آماده‌سازی مأموریت','مرحله اول: جمع‌آوری سرنخ','مرحله دوم: بررسی شواهد','مرحله سوم: حل پرونده'];
+function show(id){document.querySelectorAll('main .panel').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+function progress(n,label){document.getElementById('bar').style.width=n+'%';document.getElementById('pct').innerText=n+'٪';if(label)document.getElementById('phase').innerText=label;}
+function begin(){if(!document.getElementById('student').value.trim()){alert('اسم کارآگاه را وارد کن!');return;}show('guide');progress(10,phaseNames[1]);renderGuide();}
+function renderGuide(){const x=guides[g];let html='<h3>'+x.q+'</h3><div class="options">';x.a.forEach((v,i)=>html+=`<button class="option" onclick="chooseGuide(${i})" id="ga${i}">${v}</button>`);html+='</div><div class="feedback" id="ghint">🕵️ اول خوب فکر کن و بعد یکی از پاسخ‌ها را انتخاب کن.</div>';document.getElementById('guideContent').innerHTML=html;let b=document.getElementById('guideNext');b.disabled=true;}
+function chooseGuide(i){guideAnswers[g]=i;guides[g].a.forEach((_,j)=>document.getElementById('ga'+j).classList.toggle('selected',i===j));document.getElementById('ghint').innerText='💬 '+guides[g].hint;document.getElementById('guideNext').disabled=false;}
+function nextGuide(){if(guideAnswers[g]===undefined)return;g++;if(g<guides.length)renderGuide();else{show('experiment');progress(38,phaseNames[2]);renderStep();}}
+function renderStep(){let s=steps[e];document.getElementById('expEmoji').innerText=s[0];document.getElementById('expTitle').innerText=s[1];document.getElementById('expText').innerText=s[2];document.getElementById('expNumber').innerText='گام '+(e+1)+' از '+steps.length;document.getElementById('expNext').innerText=e===steps.length-1?'رفتن به آزمون 🎯':'مرحله بعد ←';}
+function nextStep(){if(e<steps.length-1){e++;renderStep();progress(38+e*7,phaseNames[2]);}else{show('quiz');progress(82,phaseNames[3]);renderQuiz();}}
+function previousStep(){if(e>0){e--;renderStep();progress(38+e*7,phaseNames[2]);}}
+function renderQuiz(){let x=quizzes[q];answered=false;let html='<h3>'+x.q+'</h3><div class="options">';x.a.forEach((v,i)=>html+=`<button class="option" id="qa${i}" onclick="chooseQuiz(${i})">${v}</button>`);html+='</div><div class="feedback hidden" id="qfeedback"></div>';document.getElementById('quizContent').innerHTML=html;document.getElementById('quizNext').disabled=true;}
+function chooseQuiz(i){if(answered)return;answered=true;if(i===quizzes[q].correct)score++;quizzes[q].a.forEach((_,j)=>document.getElementById('qa'+j).classList.toggle('selected',i===j));let f=document.getElementById('qfeedback');f.classList.remove('hidden');f.innerText=(i===quizzes[q].correct?'🌟 آفرین! پاسخ درست است. ':'🌱 اشکالی ندارد، از اشتباه‌ها هم یاد می‌گیریم! ')+quizzes[q].explain;document.getElementById('quizNext').disabled=false;}
+function nextQuiz(){if(!answered)return;q++;if(q<quizzes.length)renderQuiz();else finish();}
+function finish(){show('finish');progress(100,'پرونده تکمیل شد');let name=document.getElementById('student').value.trim();document.getElementById('resultText').innerText='کارآگاه '+name+' عزیز، تو با دقت آزمایش را دنبال کردی و به پایان پرونده رسیدی!';document.getElementById('score').innerText='امتیاز تو: '+score+' از ۳';document.getElementById('award').innerText=score===3?'🏆 نشان کارآگاه نابغه!':score===2?'🥇 نشان کارآگاه پرتلاش!':'🌟 نشان کارآگاه کنجکاو!';}
+</script>
+</body>
+</html>
